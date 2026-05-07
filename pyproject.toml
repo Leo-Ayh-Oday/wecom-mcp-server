@@ -1,0 +1,25 @@
+[project]
+name = "wecom-mcp-server"
+version = "0.1.0"
+description = "MCP Server for WeCom/WeChat Work — rich messaging (text, markdown, news, images) for AI Agents"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+authors = [{name = "Leo-Ayh-Oday"}]
+keywords = ["wecom", "wechat-work", "mcp", "model-context-protocol", "bot", "enterprise"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+[project.urls]
+Homepage = "https://github.com/Leo-Ayh-Oday/wecom-mcp-server"
+[project.scripts]
+wecom-mcp = "wecom_mcp.server:main"
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+[tool.pytest.ini_options]
+testpaths = ["tests"]
